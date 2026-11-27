@@ -1,0 +1,22 @@
+{
+  "name": "listen-to-wikipedia",
+  "version": "2.0.0-alpha.3",
+  "description": "Real-time sonification and visualisation of Wikipedia edits, built on the Web Audio API.",
+  "private": true,
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "relay": "node relay/server.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

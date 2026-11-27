@@ -38,3 +38,8 @@ nosetests.xml
 # Translations
 *.mo
 
+
+# Node / Vite / Netlify
+node_modules/
+dist/
+.netlify/

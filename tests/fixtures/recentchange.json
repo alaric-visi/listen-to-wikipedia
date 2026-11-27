@@ -1,0 +1,250 @@
+[
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://commons.wikimedia.org/wiki/File:Example.jpg",
+      "id": "00000000-0000-4000-8000-000000000001",
+      "domain": "commons.wikimedia.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "id": 1,
+    "type": "edit",
+    "namespace": 6,
+    "title": "File:Example.jpg",
+    "comment": "structured data",
+    "timestamp": 1795640400,
+    "user": "ExampleBot",
+    "bot": true,
+    "minor": false,
+    "length": {
+      "old": 6000,
+      "new": 6300
+    },
+    "revision": {
+      "old": 100,
+      "new": 101
+    },
+    "server_url": "https://commons.wikimedia.org",
+    "server_name": "commons.wikimedia.org",
+    "server_script_path": "/w",
+    "wiki": "commonswiki"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://ru.wikinews.org/wiki/X",
+      "id": "00000000-0000-4000-8000-000000000002",
+      "domain": "ru.wikinews.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "id": 2,
+    "type": "edit",
+    "namespace": 0,
+    "title": "X",
+    "comment": "",
+    "timestamp": 1795640401,
+    "user": "NewsBot",
+    "bot": true,
+    "minor": false,
+    "length": {
+      "old": 1400,
+      "new": 1450
+    },
+    "revision": {
+      "old": 200,
+      "new": 201
+    },
+    "server_url": "https://ru.wikinews.org",
+    "server_name": "ru.wikinews.org",
+    "server_script_path": "/w",
+    "wiki": "ruwikinews"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://www.wikidata.org/wiki/Q123456789",
+      "id": "00000000-0000-4000-8000-000000000003",
+      "domain": "www.wikidata.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "id": 3,
+    "type": "new",
+    "namespace": 0,
+    "title": "Q123456789",
+    "comment": "/* wbeditentity-create-item:0| */",
+    "timestamp": 1795640402,
+    "user": "Example Editor",
+    "bot": false,
+    "minor": false,
+    "length": {
+      "new": 7815
+    },
+    "revision": {
+      "new": 2400000001
+    },
+    "server_url": "https://www.wikidata.org",
+    "server_name": "www.wikidata.org",
+    "server_script_path": "/w",
+    "wiki": "wikidatawiki"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://auth.wikimedia.org/enwiki/wiki/Special:Log/newusers",
+      "id": "00000000-0000-4000-8000-000000000004",
+      "domain": "auth.wikimedia.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "type": "log",
+    "namespace": 2,
+    "title": "User:Newcomer Example",
+    "comment": "",
+    "timestamp": 1795640403,
+    "user": "Newcomer Example",
+    "bot": false,
+    "log_type": "newusers",
+    "log_action": "create",
+    "log_action_comment": "created a new user account",
+    "server_url": "https://auth.wikimedia.org",
+    "server_name": "auth.wikimedia.org",
+    "server_script_path": "/enwiki/w",
+    "wiki": "enwiki"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://auth.wikimedia.org/dewiki/wiki/Special:Log/newusers",
+      "id": "00000000-0000-4000-8000-000000000005",
+      "domain": "auth.wikimedia.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "type": "log",
+    "namespace": 2,
+    "title": "Benutzer:Beispiel",
+    "comment": "",
+    "timestamp": 1795640404,
+    "user": "Beispiel",
+    "bot": false,
+    "log_type": "newusers",
+    "log_action": "create",
+    "log_action_comment": "",
+    "server_url": "https://auth.wikimedia.org",
+    "server_name": "auth.wikimedia.org",
+    "server_script_path": "/dewiki/w",
+    "wiki": "dewiki"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://fr.wikipedia.org/wiki/Utilisateur:Global",
+      "id": "00000000-0000-4000-8000-000000000006",
+      "domain": "fr.wikipedia.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "type": "log",
+    "namespace": 2,
+    "title": "Utilisateur:Global",
+    "comment": "",
+    "timestamp": 1795640405,
+    "user": "Global",
+    "bot": false,
+    "log_type": "newusers",
+    "log_action": "autocreate",
+    "server_url": "https://fr.wikipedia.org",
+    "server_name": "fr.wikipedia.org",
+    "server_script_path": "/w",
+    "wiki": "frwiki"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://ru.wikipedia.org/wiki/X",
+      "id": "00000000-0000-4000-8000-000000000007",
+      "domain": "ru.wikipedia.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "type": "log",
+    "namespace": 2,
+    "title": "X",
+    "comment": "",
+    "timestamp": 1795640406,
+    "user": "Admin",
+    "bot": false,
+    "log_type": "block",
+    "log_action": "block",
+    "server_url": "https://ru.wikipedia.org",
+    "server_name": "ru.wikipedia.org",
+    "server_script_path": "/w",
+    "wiki": "ruwiki"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://ko.wikipedia.org/wiki/Category:X",
+      "id": "00000000-0000-4000-8000-000000000008",
+      "domain": "ko.wikipedia.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "id": 8,
+    "type": "categorize",
+    "namespace": 14,
+    "title": "Category:X",
+    "comment": "[[Y]] added to category",
+    "timestamp": 1795640407,
+    "user": "TagBot",
+    "bot": true,
+    "server_url": "https://ko.wikipedia.org",
+    "server_name": "ko.wikipedia.org",
+    "server_script_path": "/w",
+    "wiki": "kowiki"
+  },
+  {
+    "$schema": "/mediawiki/recentchange/1.0.0",
+    "meta": {
+      "uri": "https://en.wikipedia.org/wiki/Talk:Octopus",
+      "id": "00000000-0000-4000-8000-000000000009",
+      "domain": "en.wikipedia.org",
+      "stream": "mediawiki.recentchange",
+      "dt": "2026-11-26T21:00:00.000Z"
+    },
+    "id": 9,
+    "type": "edit",
+    "namespace": 1,
+    "title": "Talk:Octopus",
+    "comment": "reply",
+    "timestamp": 1795640408,
+    "user": "Cephalopod fan",
+    "bot": false,
+    "minor": false,
+    "length": {
+      "old": 5000,
+      "new": 5210
+    },
+    "revision": {
+      "old": 300,
+      "new": 301
+    },
+    "server_url": "https://en.wikipedia.org",
+    "server_name": "en.wikipedia.org",
+    "server_script_path": "/w",
+    "wiki": "enwiki"
+  },
+  {
+    "meta": {
+      "domain": "canary",
+      "id": "canary-1"
+    },
+    "type": "edit",
+    "server_name": "en.wikipedia.org",
+    "wiki": "enwiki",
+    "title": "Canary"
+  }
+]

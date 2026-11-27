@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Listen to Wikipedia</title>
+  <meta name="description" content="Listen to Wikipedia's recent changes as music, live.">
+  <meta name="theme-color" content="#1c2733">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header id="header">
+    <h1>Listen to Wikipedia</h1>
+    <div class="controls">
+      <span id="status" class="status" role="status" aria-live="polite">Connecting…</span>
+      <label class="control">
+        <span class="visually-hidden">Mood</span>
+        <select id="mood-select" aria-label="Mood"></select>
+      </label>
+      <button id="mute" type="button" class="icon-button" aria-pressed="false" title="Mute">
+        <span class="visually-hidden">Mute</span><span aria-hidden="true" class="speaker">🔊</span>
+      </button>
+      <input id="volume" type="range" min="0" max="100" step="1" value="80" aria-label="Volume">
+      <a id="about-link" href="#about">about</a>
+    </div>
+  </header>
+
+  <main>
+    <div id="area">
+      <div id="start" class="start">
+        <button id="start-button" type="button" class="start-button" disabled>
+          <span aria-hidden="true">▶</span> Start listening
+        </button>
+        <p id="start-note" class="start-note">Loading…</p>
+      </div>
+      <aside id="key" class="key" aria-label="Key"></aside>
+    </div>
+
+    <section id="content" class="panel">
+      <div id="rc-log-c">
+        <h2>Recent changes</h2>
+        <ul id="rc-log"></ul>
+        <div class="note">
+          <p id="edit-counter"></p>
+          <p>For more, see Wikipedia's RecentChanges pages for <a href="https://www.wikipedia.org/" target="_blank" rel="noopener">each language</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="foot" aria-label="Settings">
+      <h3>Sound</h3>
+      <div id="mood-list" class="mood-list"></div>
+      <p><input type="checkbox" id="pad"> <label for="pad">Play a harmony pad under the notes</label></p>
+
+      <h3>Signals</h3>
+      <p class="muted">What else each edit tells you, beyond its size. These need the extra data, which the relay always sends.</p>
+      <div id="signal-list" class="signal-list"></div>
+      <p><input type="checkbox" id="show-key"> <label for="show-key">Show a key on the graphics</label></p>
+
+      <h3>Feed</h3>
+      <div class="feed-row">
+        <label for="source-select">Source</label>
+        <select id="source-select">
+          <option value="live">Live (via relay, or direct if it's down)</option>
+          <option value="direct">Live, direct from Wikimedia</option>
+          <option value="sim">Simulated</option>
+          <option value="replay">Recording</option>
+        </select>
+        <button id="load-recording" type="button">Open recording…</button>
+        <input id="recording-file" type="file" accept=".gz,.ndjson,.json" hidden>
+        <span id="recording-name" class="muted" hidden></span>
+      </div>
+      <p id="extras-row"><input type="checkbox" id="extras"> <label for="extras">Extra data: real revert detection, revert risk and article topics. Connecting directly, this raises the download from about 53 KB/s to 120 KB/s (≈ 430 MB an hour).</label></p>
+      <p><button id="record" type="button" aria-pressed="false">● Record</button> <span id="record-status" class="muted"></span></p>
+      <p id="feed-stats" class="feed-stats"></p>
+
+      <h3>Display</h3>
+      <p><input type="checkbox" id="welcome"> <label for="welcome">Hide new user announcements</label></p>
+      <p><input type="checkbox" id="titles"> <label for="titles">Hide article titles</label></p>
+      <p><input type="checkbox" id="hide-rc-box"> <label for="hide-rc-box">Hide recent changes console</label></p>
+      <p><input type="checkbox" id="background-mode"> <label for="background-mode">Hide graphics for background listening</label></p>
+
+      <h3>Languages</h3>
+      <div id="lang-boxes" class="lang-boxes"></div>
+
+      <h3>Tags</h3>
+      <p>Listen for edits with a hashtag in the edit summary. Enter a hashtag below, then make an edit with the same tag in the <a href="https://en.wikipedia.org/wiki/Help:Edit_summary" target="_blank" rel="noopener">edit summary</a>. While tags are set, you will only hear edits with those tags.</p>
+      <p><input id="filter" type="text" placeholder="Add tags, separated by spaces or commas" autocomplete="off" spellcheck="false"></p>
+
+      <h3 id="about">About</h3>
+      <p>Listen to the sound of Wikipedia's recent changes. Bells mark additions and string plucks mark removals. The bigger the edit, the deeper the note. Green circles are edits by <a href="https://www.mediawiki.org/wiki/Trust_and_Safety_Product/Temporary_Accounts/FAQ" target="_blank" rel="noopener">logged-out (temporary account) editors</a>, and purple circles are <a href="https://en.wikipedia.org/wiki/Wikipedia:Bots" target="_blank" rel="noopener">bots</a>, which also sound a little softer. New articles ring out a short arpeggio, very large edits add a deep swell, and a string swell greets each new user; click the blue banner to welcome them.</p>
+      <p>Other signals change how each edit sounds. A revert plays its note backwards, swelling in and stopping on the beat, and its ring closes inwards. An edit that a model thinks is likely to be reverted first leans on a clashing note a semitone up before resolving, and has a dashed red outline. Edits by newcomers (50 edits or fewer) add a high glint and a small star. The article's topic sets the register and tone: science and technology sit higher and brighter, history and society lower and warmer, geography wider in the stereo field, and culture in more reverb; the outline colour shows which.</p>
+      <p>In every mood except Classic, notes are tuned to a key and land on a gentle beat, over a chord progression whose pad grows with the edit rate.</p>
+      <p>Edits arrive live from Wikimedia's public <a href="https://wikitech.wikimedia.org/wiki/Event_Platform/EventStreams_HTTP_Service" target="_blank" rel="noopener">EventStreams</a> feed, either directly or through a small relay that merges in revert detection, revert-risk scores and article topics and sends each listener only their languages. Sound is made with the Web Audio API. This site uses no analytics or cookies.</p>
+      <p>Based on <a href="https://github.com/hatnote/listen-to-wikipedia" target="_blank" rel="noopener">Listen to Wikipedia</a> by Hatnote (Stephen LaPorte and Mahmoud Hashemi), itself inspired by <a href="https://www.bitlisten.com/" target="_blank" rel="noopener">BitListen</a> by Maximillian Laumeister. Source <a href="https://github.com/alaric-visi/listen-to-wikipedia" target="_blank" rel="noopener">on GitHub</a>; <a href="/LICENSE.txt" target="_blank" rel="noopener">licence and copyright notices</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,184 @@
+[
+ {
+  "k": "e",
+  "w": "enwiki",
+  "u": "LionmerterTHE",
+  "ts": 1795738391,
+  "r": 1388190953,
+  "o": 1210924848,
+  "t": "Legende (opera)",
+  "ns": 0,
+  "s": 2,
+  "f": 2,
+  "rv": "",
+  "rk": 0.02,
+  "tp": [
+   "Geography.Regions.Europe.Western_Europe",
+   "Culture.Media.Media*",
+   "Geography.Regions.Europe.Europe*"
+  ],
+  "ec": 105909
+ },
+ {
+  "k": "e",
+  "w": "enwiki",
+  "u": "ZackBot",
+  "ts": 1795738389,
+  "r": 1388190952,
+  "o": 1379135124,
+  "t": "Udon Banjan United F.C.",
+  "ns": 0,
+  "s": 0,
+  "f": 3,
+  "rv": "",
+  "rk": 0.024,
+  "tp": [
+   "Culture.Sports",
+   "Geography.Regions.Asia.Southeast_Asia",
+   "Geography.Regions.Asia.Asia*"
+  ],
+  "ec": 1312304
+ },
+ {
+  "k": "e",
+  "w": "dewiki",
+  "u": "M2k~dewiki",
+  "ts": 1795738392,
+  "r": 272516564,
+  "o": 272516353,
+  "t": "Mein Freund der Scheich",
+  "ns": 0,
+  "s": 47,
+  "rv": "",
+  "rk": 0.056,
+  "ec": 1111958
+ },
+ {
+  "k": "n",
+  "w": "enwiki",
+  "u": "Crampcomes",
+  "ts": 1795738392,
+  "r": 1388190957,
+  "o": null,
+  "t": "Batulo Jun",
+  "ns": 0,
+  "s": 1442,
+  "rv": "",
+  "tp": [
+   "Geography.Regions.Asia.South_Asia",
+   "Geography.Regions.Asia.Asia*",
+   "Culture.Media.Films"
+  ],
+  "ec": 6284
+ },
+ {
+  "k": "e",
+  "w": "enwiki",
+  "u": "LionmerterTHE",
+  "ts": 1795738385,
+  "r": 1388190945,
+  "o": 1278675092,
+  "t": "2019 Serbia FIBA Basketball World Cup team",
+  "ns": 0,
+  "s": 2,
+  "f": 2,
+  "rv": "",
+  "rk": 0.043,
+  "ec": 105907
+ },
+ {
+  "k": "x",
+  "w": "enwiki",
+  "r": 1388190945,
+  "tp": [
+   "Culture.Sports"
+  ]
+ },
+ {
+  "k": "e",
+  "w": "enwiki",
+  "u": "Mangroves",
+  "ts": 1795738381,
+  "r": 1388190931,
+  "o": 1388184299,
+  "t": "Weaponization of antisemitism",
+  "ns": 0,
+  "s": 2977,
+  "rv": "",
+  "rk": 0.225,
+  "ec": 13332
+ },
+ {
+  "k": "x",
+  "w": "enwiki",
+  "r": 1388190931,
+  "tp": [
+   "Culture.Philosophy_and_religion"
+  ]
+ },
+ {
+  "k": "e",
+  "w": "enwiki",
+  "u": "Citation bot",
+  "ts": 1795738395,
+  "r": 1388190970,
+  "o": 1376989733,
+  "t": "Bayesian probability",
+  "ns": 0,
+  "s": -80,
+  "f": 1,
+  "h": [
+   "ucb_webform"
+  ],
+  "rv": "",
+  "rk": 0.057,
+  "tp": [
+   "STEM.Mathematics",
+   "STEM.STEM*"
+  ],
+  "ec": 6130415
+ },
+ {
+  "k": "e",
+  "w": "dewiki",
+  "u": "Scharonebene",
+  "ts": 1795738399,
+  "r": 272516566,
+  "o": 258179976,
+  "t": "Scharonebene",
+  "ns": 0,
+  "s": 68,
+  "rv": "",
+  "rk": 0.629,
+  "tp": [
+   "Geography.Regions.Asia.West_Asia",
+   "Geography.Regions.Asia.Asia*"
+  ],
+  "ec": 4
+ },
+ {
+  "k": "u",
+  "w": "enwiki",
+  "u": "ViolentForceBC",
+  "ts": 1795738401
+ },
+ {
+  "k": "e",
+  "w": "enwiki",
+  "u": "LionmerterTHE",
+  "ts": 1795738399,
+  "r": 1388190979,
+  "o": 1387503087,
+  "t": "Empis borealis",
+  "ns": 0,
+  "s": -6,
+  "f": 2,
+  "rv": "",
+  "rk": 0.19,
+  "tp": [
+   "STEM.Biology",
+   "STEM.STEM*"
+  ],
+  "ec": 105914
+ }
+]

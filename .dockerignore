@@ -1,0 +1,9 @@
+# Only src/data, src/util and relay/ go into the relay image; keep the
+# upload to Fly's builder small.
+node_modules
+dist
+.git
+.netlify
+public
+tests
+*.zip

@@ -1,0 +1,15 @@
+# Netlify serves the built static site from dist/. Security and caching
+# headers are written to dist/_headers at build time (see vite.config.js),
+# so the Content Security Policy can include the relay's address.
+#
+# Set VITE_RELAY_URL in Netlify (Site settings → Environment variables) to
+# your relay's URL, e.g. https://l2w-relay.fly.dev. Without it, the app
+# connects to Wikimedia directly. The relay itself can't run on Netlify,
+# whose functions are stopped after seconds; see relay/ and the README.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

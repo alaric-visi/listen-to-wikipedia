@@ -1,0 +1,213 @@
+[
+  {
+    "type": "edit",
+    "namespace": 0,
+    "title": "Cow Belles",
+    "timestamp": 1795733056,
+    "user": "~2026-58639-01",
+    "bot": false,
+    "minor": false,
+    "length": {
+      "old": 13336,
+      "new": 13281
+    },
+    "revision": {
+      "old": 1387995810,
+      "new": 1388177877
+    },
+    "server_url": "https://en.wikipedia.org",
+    "server_name": "en.wikipedia.org",
+    "server_script_path": "/w",
+    "wiki": "enwiki",
+    "comment": "",
+    "meta": {
+      "id": "4359bc86-0fbd-4f6b-aab7-7c347bf93c99",
+      "dt": "2026-11-26T22:44:18.822Z",
+      "stream": "mediawiki.recentchange",
+      "domain": "en.wikipedia.org"
+    }
+  },
+  {
+    "type": "new",
+    "namespace": 0,
+    "title": "Fashion Freak Show",
+    "timestamp": 1795733137,
+    "user": "Weekee287",
+    "bot": false,
+    "minor": false,
+    "length": {
+      "new": 13900
+    },
+    "revision": {
+      "new": 241709271
+    },
+    "server_url": "https://fr.wikipedia.org",
+    "server_name": "fr.wikipedia.org",
+    "server_script_path": "/w",
+    "wiki": "frwiki",
+    "comment": "",
+    "meta": {
+      "id": "2abcb4b0-b81a-48d8-858e-db98ac0066ee",
+      "dt": "2026-11-26T22:45:38.803Z",
+      "stream": "mediawiki.recentchange",
+      "domain": "fr.wikipedia.org"
+    }
+  },
+  {
+    "type": "log",
+    "namespace": 2,
+    "title": "User:Munnaptkbd",
+    "timestamp": 1795733059,
+    "user": "Munnaptkbd",
+    "bot": false,
+    "server_url": "https://auth.wikimedia.org",
+    "server_name": "auth.wikimedia.org",
+    "server_script_path": "/enwiki/w",
+    "wiki": "enwiki",
+    "log_type": "newusers",
+    "log_action": "create",
+    "comment": "",
+    "meta": {
+      "id": "b07e8c4a-5e69-4aba-99dd-f5de18be5aa2",
+      "dt": "2026-11-26T22:44:20.142Z",
+      "stream": "mediawiki.recentchange",
+      "domain": "auth.wikimedia.org"
+    }
+  },
+  {
+    "database": "enwiki",
+    "rev_id": 1388177877,
+    "rev_parent_id": 1387995810,
+    "page_namespace": 0,
+    "tags": [
+      "mw-manual-revert"
+    ],
+    "prior_state": {
+      "tags": []
+    },
+    "performer": {
+      "user_is_bot": false,
+      "user_edit_count": 1052,
+      "user_registration_dt": "2026-11-04T02:09:34Z"
+    },
+    "meta": {
+      "id": "40403eea-574c-40a5-88f0-822061d35c9d",
+      "dt": "2026-11-26T22:44:18.786Z",
+      "stream": "mediawiki.revision-tags-change",
+      "domain": "en.wikipedia.org"
+    }
+  },
+  {
+    "wiki_id": "enwiki",
+    "page_change_kind": "edit",
+    "page": {
+      "namespace_id": 0,
+      "wikibase_item_id": "Q1753186"
+    },
+    "performer": {
+      "is_temp": true,
+      "is_bot": false,
+      "edit_count": 1052,
+      "registration_dt": "2026-11-04T02:09:34Z"
+    },
+    "revision": {
+      "rev_id": 1388177877,
+      "rev_parent_id": 1387995810,
+      "rev_size": 13281,
+      "revert": {
+        "method": "manual",
+        "is_exact": true,
+        "rev_original_id": 1369919977,
+        "rev_original_dt": "2026-08-18T01:00:12Z",
+        "rev_reverted_oldest_id": 1387995810,
+        "rev_reverted_newest_id": 1387995810
+      }
+    },
+    "prior_state": {
+      "revision": {
+        "rev_id": 1387995810,
+        "rev_size": 13336
+      }
+    },
+    "meta": {
+      "id": "e87a2ec1-314d-48ef-968a-f141bb372cfe",
+      "dt": "2026-11-26T22:44:18.890Z",
+      "stream": "mediawiki.page_change.v1",
+      "domain": "en.wikipedia.org"
+    }
+  },
+  {
+    "wiki_id": "enwiki",
+    "page_change_kind": "edit",
+    "page": {
+      "namespace_id": 1
+    },
+    "performer": {
+      "is_temp": false,
+      "is_bot": false,
+      "edit_count": 10049,
+      "registration_dt": "2024-04-04T01:48:49Z"
+    },
+    "revision": {
+      "rev_id": 1388177876,
+      "rev_parent_id": 1388096208,
+      "rev_size": 5859
+    },
+    "prior_state": {
+      "revision": {
+        "rev_id": 1388096208,
+        "rev_size": 5586
+      }
+    },
+    "meta": {
+      "id": "b41bdd1c-9117-418f-b0fc-589a464a466d",
+      "dt": "2026-11-26T22:44:18.591Z",
+      "stream": "mediawiki.page_change.v1",
+      "domain": "en.wikipedia.org"
+    }
+  },
+  {
+    "wiki_id": "enwiki",
+    "revision": {
+      "rev_id": 1388177877
+    },
+    "predicted_classification": {
+      "model_name": "revertrisk-language-agnostic",
+      "predictions": [
+        "true"
+      ],
+      "probabilities": {
+        "true": 0.8247305154800415
+      }
+    },
+    "meta": {
+      "id": "f3db5cc4-421a-4f59-ba53-0184f575945a",
+      "dt": "2026-11-26T22:44:19.024Z",
+      "stream": "mediawiki.page_revert_risk_prediction_change.v1",
+      "domain": "en.wikipedia.org"
+    }
+  },
+  {
+    "wiki_id": "enwiki",
+    "revision": {
+      "rev_id": 1388177874
+    },
+    "predicted_classification": {
+      "model_name": "outlink-topic-model",
+      "predictions": [
+        "Culture.Sports",
+        "Geography.Regions.Americas.South_America"
+      ],
+      "probabilities": {
+        "Culture.Sports": 0.9990989565849304,
+        "Geography.Regions.Americas.South_America": 0.9019306898117065
+      }
+    },
+    "meta": {
+      "id": "fc0ba987-6ddb-45ca-a270-615e1e35ff86",
+      "dt": "2026-11-26T22:44:18.393Z",
+      "stream": "mediawiki.page_outlink_topic_prediction_change.v1",
+      "domain": "en.wikipedia.org"
+    }
+  }
+]
