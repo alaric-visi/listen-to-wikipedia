@@ -16,8 +16,8 @@ primary_region = "lhr"
 [env]
   PORT = "8080"
   HOLD_MS = "1500"
-  # Tighten to your site once it's live, e.g. "https://your-site.netlify.app"
-  ALLOWED_ORIGINS = "*"
+  # Restricted to the public archive origin
+  ALLOWED_ORIGINS = "https://archive.mikehiggins.me.uk"
   CONTACT = "https://github.com/alaric-visi/listen-to-wikipedia"
 
 [http_service]
